@@ -1,0 +1,20 @@
+{
+  "name": "recall-isil-transcripcion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microservicio de Recall ISIL: obtiene la transcripción (VTT) de una grabación de Zoom de ISIL",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "playwright": "1.66.0"
+  }
+}
